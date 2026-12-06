@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: runbook-runner
+  namespace: runbook-runner
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: runbook-runner.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: runbook-runner
+                port:
+                  name: http
+  tls:
+    - hosts: [runbook-runner.example.com]
+      secretName: runbook-runner-tls
