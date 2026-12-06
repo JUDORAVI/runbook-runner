@@ -19,7 +19,7 @@ permissions:
   packages: write
 
 concurrency:
-  group: deploy-sre-runbook-runner-${{ inputs.target || 'ecs' }}
+  group: deploy-runbook-runner-${{ inputs.target || 'ecs' }}
   cancel-in-progress: false
 
 env:

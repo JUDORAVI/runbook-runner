@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/JUDORAVI/sre-runbook-runner/internal/app"
+	"github.com/JUDORAVI/runbook-runner/internal/app"
 )
 
 func main() {
